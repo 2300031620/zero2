@@ -1,0 +1,9 @@
+[
+    {
+        "user": "SYSTEM",
+        "failed_logins": 0,
+        "privilege_escalation": true,
+        "off_hours_activity": false,
+        "risk_score": 40
+    }
+]

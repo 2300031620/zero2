@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Zero Trust Insider Threat Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <style>
+        body {
+            font-family: "Segoe UI", Arial;
+            background: linear-gradient(180deg, #020617, #020617);
+            color: #e5e7eb;
+            margin: 0;
+        }
+
+        h1 {
+            text-align: center;
+            padding: 20px;
+            letter-spacing: 1px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .card {
+            background: #0f172a;
+            padding: 20px;
+            border-radius: 14px;
+            box-shadow: 0 0 30px rgba(0,0,0,0.6);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background: #1e293b;
+            color: #cbd5f5;
+        }
+
+        tr:nth-child(even) {
+            background: #020617;
+        }
+
+        .ALLOW { color: #22c55e; font-weight: bold; }
+        .MFA_REQUIRED { color: #facc15; font-weight: bold; }
+        .DENY { color: #ef4444; font-weight: bold; }
+
+        .risky {
+            background: rgba(239,68,68,0.15) !important;
+        }
+
+        footer {
+            text-align: center;
+            padding: 12px;
+            font-size: 12px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>🛡 Zero Trust Insider Threat Dashboard</h1>
+
+<div class="container">
+
+    <div class="card">
+        <h3>📊 Insider Risk Scores</h3>
+        <canvas id="riskChart"></canvas>
+    </div>
+
+    <div class="card">
+        <h3>🔐 Access Decisions</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>User</th>
+                    <th>Risk</th>
+                    <th>Decision</th>
+                </tr>
+            </thead>
+            <tbody id="decisionTable"></tbody>
+        </table>
+    </div>
+
+    <div class="card" style="grid-column: span 2;">
+        <h3>📄 User Activity Log Reports</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>User</th>
+                    <th>Login Time</th>
+                    <th>Location</th>
+                    <th>Device</th>
+                    <th>File Access</th>
+                    <th>Failed Logins</th>
+                </tr>
+            </thead>
+            <tbody id="logTable">
+                <tr><td colspan="6">Loading logs…</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+<footer>
+    Zero Trust Continuous Verification • UEBA Powered
+</footer>
+
+<script>
+let chart;
+
+// -------- DASHBOARD --------
+function loadDashboard() {
+    fetch("/access_decision")
+        .then(res => res.json())
+        .then(data => {
+            const users = data.map(u => u.user);
+            const risks = data.map(u => u.risk_score);
+
+            if (chart) chart.destroy();
+
+            chart = new Chart(document.getElementById("riskChart"), {
+                type: "bar",
+                data: {
+                    labels: users,
+                    datasets: [{
+                        label: "Risk Score",
+                        data: risks,
+                        backgroundColor: risks.map(r =>
+                            r >= 75 ? "#ef4444" :
+                            r >= 40 ? "#facc15" :
+                            "#22c55e"
+                        )
+                    }]
+                },
+                options: { scales: { y: { beginAtZero: true, max: 100 } } }
+            });
+
+            const table = document.getElementById("decisionTable");
+            table.innerHTML = "";
+            data.forEach(u => {
+                table.innerHTML += `
+                    <tr>
+                        <td>${u.user}</td>
+                        <td>${u.risk_score}</td>
+                        <td class="${u.decision}">${u.decision}</td>
+                    </tr>
+                `;
+            });
+        });
+}
+
+// -------- LOGS --------
+function loadLogs() {
+    fetch("/logs")
+        .then(res => res.json())
+        .then(data => {
+            const table = document.getElementById("logTable");
+            table.innerHTML = "";
+
+            data.forEach(log => {
+                const risky = log.failed_logins >= 3 || log.file_access_count >= 30;
+                table.innerHTML += `
+                    <tr class="${risky ? 'risky' : ''}">
+                        <td>${log.user}</td>
+                        <td>${log.login_time}</td>
+                        <td>${log.location}</td>
+                        <td>${log.device}</td>
+                        <td>${log.file_access_count}</td>
+                        <td>${log.failed_logins}</td>
+                    </tr>
+                `;
+            });
+        });
+}
+
+// ✅ THIS WAS MISSING
+loadDashboard();
+loadLogs();
+setInterval(() => {
+    loadDashboard();
+    loadLogs();
+}, 10000);
+</script>
+
+</body>
+</html>

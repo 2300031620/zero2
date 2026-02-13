@@ -1,0 +1,38 @@
+[
+    {
+        "event_id": 4672,
+        "source": "Microsoft-Windows-Security-Auditing",
+        "time": "Fri Feb 13 14:17:07 2026",
+        "event_type": 8
+    },
+    {
+        "event_id": 4624,
+        "source": "Microsoft-Windows-Security-Auditing",
+        "time": "Fri Feb 13 14:17:07 2026",
+        "event_type": 8
+    },
+    {
+        "event_id": 4672,
+        "source": "Microsoft-Windows-Security-Auditing",
+        "time": "Fri Feb 13 14:16:10 2026",
+        "event_type": 8
+    },
+    {
+        "event_id": 4624,
+        "source": "Microsoft-Windows-Security-Auditing",
+        "time": "Fri Feb 13 14:16:10 2026",
+        "event_type": 8
+    },
+    {
+        "event_id": 4798,
+        "source": "Microsoft-Windows-Security-Auditing",
+        "time": "Fri Feb 13 14:15:20 2026",
+        "event_type": 8
+    },
+    {
+        "event_id": 4798,
+        "source": "Microsoft-Windows-Security-Auditing",
+        "time": "Fri Feb 13 14:15:20 2026",
+        "event_type": 8
+    }
+]

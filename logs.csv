@@ -1,0 +1,6 @@
+user,login_time,location,device,file_access_count,failed_logins
+alice,09:00,Office,Laptop,5,0
+alice,02:30,Remote,Unknown,45,4
+bob,10:00,Office,Laptop,8,0
+bob,01:00,Remote,Unknown,30,3
+
