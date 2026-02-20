@@ -1,68 +1,87 @@
-from flask import Flask, jsonify, render_template
+from flask import Flask, request, jsonify, render_template
+import csv, os, json
 import pandas as pd
-import json
 
 app = Flask(__name__)
-# ---------- LOG REPORTS ----------
-@app.route("/logs")
-def logs():
-    print("LOGS ENDPOINT HIT")   # 👈 ADD THIS LINE
-    logs_df = pd.read_csv("logs.csv")
-    return jsonify(logs_df.to_dict(orient="records"))
-# ---------- LOAD DATA ----------
-data = pd.read_csv("logs.csv")
+
+LOG_FILE = "logs.csv"
+
+FIELDS = [
+    "timestamp",
+    "user",
+    "action",
+    "source_ip",
+    "login_time",
+    "location",
+    "device",
+    "file_access_count",
+    "failed_logins",
+    "files_accessed",
+    "file_names"
+]
+
+# ---------- CREATE CSV IF NOT EXISTS ----------
+if not os.path.exists(LOG_FILE):
+    with open(LOG_FILE, "w", newline="", encoding="utf-8") as f:
+        writer = csv.writer(f)
+        writer.writerow(FIELDS)
 
 # ---------- DASHBOARD ----------
 @app.route("/")
 def dashboard():
     return render_template("dashboard.html")
 
-# ---------- CSV RULE ENGINE ----------
-@app.route("/evaluate/<user>")
-def evaluate(user):
-    user_data = data[data['user'] == user]
+# ---------- INGEST LOGS ----------
+@app.route("/ingest_log", methods=["POST"])
+def ingest_log():
+    data = request.get_json(force=True)
 
-    if user_data.empty:
-        return jsonify({"error": "User not found"}), 404
+    # Safe extraction
+    timestamp = data.get("timestamp", "")
+    user = data.get("user", "")
+    action = data.get("action", "")
+    source_ip = data.get("source_ip", "")
+    login_time = data.get("login_time", "")
+    location = data.get("location", "")
+    device = data.get("device", "")
+    file_access_count = data.get("file_access_count", 0)
+    failed_logins = data.get("failed_logins", 0)
 
-    row = user_data.iloc[0]
-    risk = int(row['file_access_count']) * 2 + int(row['failed_logins']) * 10
+    # Handle file lists safely
+    file_names = data.get("file_names", [])
+    if isinstance(file_names, str):
+        file_names = [file_names]
 
-    decision = (
-        "DENY" if risk > 60 else
-        "MFA_REQUIRED" if risk > 30 else
-        "ALLOW"
-    )
+    files_accessed = data.get("files_accessed", len(file_names))
 
-    return jsonify({
-        "user": user,
-        "risk_score": risk,
-        "decision": decision,
-        "engine": "CSV_RULE_BASED"
-    })
+    # Append to CSV
+    with open(LOG_FILE, "a", newline="", encoding="utf-8") as f:
+        writer = csv.writer(f)
+        writer.writerow([
+            timestamp,
+            user,
+            action,
+            source_ip,
+            login_time,
+            location,
+            device,
+            file_access_count,
+            failed_logins,
+            files_accessed,
+            json.dumps(file_names)
+        ])
 
-# ---------- UEBA ZERO TRUST ----------
-@app.route("/access_decision")
-def access_decision():
-    with open("ueba_features.json") as f:
-        users = json.load(f)
+    return jsonify({"status": "log ingested"}), 200
 
-    decisions = []
-    for u in users:
-        decision = (
-            "DENY" if u["risk_score"] >= 75 else
-            "MFA_REQUIRED" if u["risk_score"] >= 40 else
-            "ALLOW"
-        )
+# ---------- API FOR LIVE DATA ----------
+@app.route("/logs")
+def logs():
+    if not os.path.exists(LOG_FILE):
+        return jsonify([])
+    df = pd.read_csv(LOG_FILE)
+    return jsonify(df.to_dict(orient="records"))
 
-        decisions.append({
-            "user": u["user"],
-            "risk_score": u["risk_score"],
-            "decision": decision,
-            "engine": "UEBA_ZERO_TRUST"
-        })
-
-    return jsonify(decisions)
-
+# ---------- START SERVER ----------
 if __name__ == "__main__":
-    app.run(debug=True)
+    # Listen on all interfaces so Kali VM can reach it
+    app.run(host="0.0.0.0", port=5000, debug=True)

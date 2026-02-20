@@ -1,201 +1,88 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <title>Zero Trust Insider Threat Dashboard</title>
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-
+    <title>LIVE User Activity Feed</title>
     <style>
         body {
-            font-family: "Segoe UI", Arial;
-            background: linear-gradient(180deg, #020617, #020617);
-            color: #e5e7eb;
-            margin: 0;
-        }
-
-        h1 {
-            text-align: center;
-            padding: 20px;
-            letter-spacing: 1px;
-        }
-
-        .container {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 20px;
-            padding: 20px;
-        }
-
-        .card {
             background: #0f172a;
-            padding: 20px;
-            border-radius: 14px;
-            box-shadow: 0 0 30px rgba(0,0,0,0.6);
+            color: #e5e7eb;
+            font-family: Arial, sans-serif;
         }
+        h2 { text-align: center; }
 
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 14px;
-        }
-
-        th, td {
-            padding: 10px;
-            text-align: left;
-        }
-
-        th {
+        .log-card {
             background: #1e293b;
-            color: #cbd5f5;
+            padding: 10px 15px;
+            margin: 8px 0;
+            border-radius: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
         }
-
-        tr:nth-child(even) {
-            background: #020617;
+        .log-card .info { flex: 1; }
+        .log-card .risk {
+            width: 100px;
+            text-align: right;
         }
-
-        .ALLOW { color: #22c55e; font-weight: bold; }
-        .MFA_REQUIRED { color: #facc15; font-weight: bold; }
-        .DENY { color: #ef4444; font-weight: bold; }
-
-        .risky {
-            background: rgba(239,68,68,0.15) !important;
+        .progress {
+            height: 10px;
+            border-radius: 5px;
+            background: #334155;
+            overflow: hidden;
+            margin-top: 5px;
         }
-
-        footer {
-            text-align: center;
-            padding: 12px;
-            font-size: 12px;
-            color: #94a3b8;
+        .progress-inner {
+            height: 100%;
+            background: #f87171;
+            width: 0%;
+        }
+        .file-list {
+            font-size: 0.85em;
+            color: #cbd5e1;
         }
     </style>
 </head>
-
 <body>
 
-<h1>🛡 Zero Trust Insider Threat Dashboard</h1>
+<h2>🔴 LIVE User Activity Feed</h2>
 
-<div class="container">
-
-    <div class="card">
-        <h3>📊 Insider Risk Scores</h3>
-        <canvas id="riskChart"></canvas>
-    </div>
-
-    <div class="card">
-        <h3>🔐 Access Decisions</h3>
-        <table>
-            <thead>
-                <tr>
-                    <th>User</th>
-                    <th>Risk</th>
-                    <th>Decision</th>
-                </tr>
-            </thead>
-            <tbody id="decisionTable"></tbody>
-        </table>
-    </div>
-
-    <div class="card" style="grid-column: span 2;">
-        <h3>📄 User Activity Log Reports</h3>
-        <table>
-            <thead>
-                <tr>
-                    <th>User</th>
-                    <th>Login Time</th>
-                    <th>Location</th>
-                    <th>Device</th>
-                    <th>File Access</th>
-                    <th>Failed Logins</th>
-                </tr>
-            </thead>
-            <tbody id="logTable">
-                <tr><td colspan="6">Loading logs…</td></tr>
-            </tbody>
-        </table>
-    </div>
-
-</div>
-
-<footer>
-    Zero Trust Continuous Verification • UEBA Powered
-</footer>
+<div id="logsContainer"></div>
 
 <script>
-let chart;
+async function loadLogs() {
+    const res = await fetch("/logs");
+    const data = await res.json();
 
-// -------- DASHBOARD --------
-function loadDashboard() {
-    fetch("/access_decision")
-        .then(res => res.json())
-        .then(data => {
-            const users = data.map(u => u.user);
-            const risks = data.map(u => u.risk_score);
+    const container = document.getElementById("logsContainer");
+    container.innerHTML = "";
 
-            if (chart) chart.destroy();
+    data.reverse().forEach(row => {
+        // Parse file names JSON
+        let files = row.file_names;
+        try { files = JSON.parse(row.file_names); } catch(e){}
 
-            chart = new Chart(document.getElementById("riskChart"), {
-                type: "bar",
-                data: {
-                    labels: users,
-                    datasets: [{
-                        label: "Risk Score",
-                        data: risks,
-                        backgroundColor: risks.map(r =>
-                            r >= 75 ? "#ef4444" :
-                            r >= 40 ? "#facc15" :
-                            "#22c55e"
-                        )
-                    }]
-                },
-                options: { scales: { y: { beginAtZero: true, max: 100 } } }
-            });
+        // Risk score (if available, else default 0)
+        let risk = row.risk_score ? row.risk_score : 0;
 
-            const table = document.getElementById("decisionTable");
-            table.innerHTML = "";
-            data.forEach(u => {
-                table.innerHTML += `
-                    <tr>
-                        <td>${u.user}</td>
-                        <td>${u.risk_score}</td>
-                        <td class="${u.decision}">${u.decision}</td>
-                    </tr>
-                `;
-            });
-        });
+        container.innerHTML += `
+        <div class="log-card">
+            <div class="info">
+                <strong>${row.user}</strong> | ${row.action} | ${row.source_ip} | ${row.device} <br>
+                Timestamp: ${row.timestamp} | File Count: ${row.file_access_count} | Failed: ${row.failed_logins} <br>
+                Files: <span class="file-list">${files.join(", ")}</span>
+            </div>
+            <div class="risk">
+                Risk: ${risk}%
+                <div class="progress"><div class="progress-inner" style="width:${risk}%"></div></div>
+            </div>
+        </div>`;
+    });
 }
 
-// -------- LOGS --------
-function loadLogs() {
-    fetch("/logs")
-        .then(res => res.json())
-        .then(data => {
-            const table = document.getElementById("logTable");
-            table.innerHTML = "";
-
-            data.forEach(log => {
-                const risky = log.failed_logins >= 3 || log.file_access_count >= 30;
-                table.innerHTML += `
-                    <tr class="${risky ? 'risky' : ''}">
-                        <td>${log.user}</td>
-                        <td>${log.login_time}</td>
-                        <td>${log.location}</td>
-                        <td>${log.device}</td>
-                        <td>${log.file_access_count}</td>
-                        <td>${log.failed_logins}</td>
-                    </tr>
-                `;
-            });
-        });
-}
-
-// ✅ THIS WAS MISSING
-loadDashboard();
+setInterval(loadLogs, 3000);
 loadLogs();
-setInterval(() => {
-    loadDashboard();
-    loadLogs();
-}, 10000);
 </script>
 
 </body>
 </html>
+1
