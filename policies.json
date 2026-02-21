@@ -1,0 +1,21 @@
+{
+  "users": {
+    "admin": "admin",
+    "employee": "employee",
+    "intern": "intern"
+  },
+  "roles": {
+    "admin": {
+      "allow_sensitive_paths": true,
+      "max_files_per_event": 100
+    },
+    "employee": {
+      "allow_sensitive_paths": false,
+      "max_files_per_event": 10
+    },
+    "intern": {
+      "allow_sensitive_paths": false,
+      "max_files_per_event": 3
+    }
+  }
+}

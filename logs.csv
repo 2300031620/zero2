@@ -1,131 +1,196 @@
-timestamp,user,action,source_ip,login_time,location,device,file_access_count,failed_logins,files_accessed,file_names
-2026-02-20T11:38:21.976544,root,FILE_ACCESS,127.0.1.1,11:38:21,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:38:27.144384,root,FILE_ACCESS,127.0.1.1,11:38:27,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:38:32.278138,root,FILE_ACCESS,127.0.1.1,11:38:32,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:38:37.318410,root,FILE_ACCESS,127.0.1.1,11:38:37,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:38:42.408868,root,FILE_ACCESS,127.0.1.1,11:38:42,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:38:47.444676,root,FILE_ACCESS,127.0.1.1,11:38:47,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:38:52.480554,root,FILE_ACCESS,127.0.1.1,11:38:52,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:38:57.515764,root,FILE_ACCESS,127.0.1.1,11:38:57,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:39:02.556288,root,FILE_ACCESS,127.0.1.1,11:39:02,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:39:07.588074,root,FILE_ACCESS,127.0.1.1,11:39:07,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:39:12.620057,root,FILE_ACCESS,127.0.1.1,11:39:12,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:39:17.685497,root,FILE_ACCESS,127.0.1.1,11:39:17,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:39:22.727787,root,FILE_ACCESS,127.0.1.1,11:39:22,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:39:27.791789,root,FILE_ACCESS,127.0.1.1,11:39:27,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:39:32.836776,root,FILE_ACCESS,127.0.1.1,11:39:32,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:39:37.880552,root,FILE_ACCESS,127.0.1.1,11:39:37,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:39:42.979226,root,FILE_ACCESS,127.0.1.1,11:39:42,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:39:48.009511,root,FILE_ACCESS,127.0.1.1,11:39:48,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:39:53.046183,root,FILE_ACCESS,127.0.1.1,11:39:53,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:39:58.080667,root,FILE_ACCESS,127.0.1.1,11:39:58,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:40:03.112091,root,FILE_ACCESS,127.0.1.1,11:40:03,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:40:08.153308,root,FILE_ACCESS,127.0.1.1,11:40:08,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:40:13.219983,root,FILE_ACCESS,127.0.1.1,11:40:13,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:40:18.253623,root,FILE_ACCESS,127.0.1.1,11:40:18,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:40:23.365608,root,FILE_ACCESS,127.0.1.1,11:40:23,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:40:28.401587,root,FILE_ACCESS,127.0.1.1,11:40:28,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:40:33.433812,root,FILE_ACCESS,127.0.1.1,11:40:33,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:40:38.473130,root,FILE_ACCESS,127.0.1.1,11:40:38,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:40:43.744532,root,FILE_ACCESS,127.0.1.1,11:40:43,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:40:48.796223,root,FILE_ACCESS,127.0.1.1,11:40:48,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:40:53.901371,root,FILE_ACCESS,127.0.1.1,11:40:53,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:40:58.950125,root,FILE_ACCESS,127.0.1.1,11:40:58,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:41:03.988581,root,FILE_ACCESS,127.0.1.1,11:41:03,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:41:09.018970,root,FILE_ACCESS,127.0.1.1,11:41:09,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:41:14.051756,root,FILE_ACCESS,127.0.1.1,11:41:14,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:41:19.102881,root,FILE_ACCESS,127.0.1.1,11:41:19,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:41:24.126865,root,FILE_ACCESS,127.0.1.1,11:41:24,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:41:29.156658,root,FILE_ACCESS,127.0.1.1,11:41:29,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:41:34.197379,root,FILE_ACCESS,127.0.1.1,11:41:34,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:41:39.238714,root,FILE_ACCESS,127.0.1.1,11:41:39,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:41:44.275963,root,FILE_ACCESS,127.0.1.1,11:41:44,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:41:49.321681,root,FILE_ACCESS,127.0.1.1,11:41:49,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:41:54.365286,root,FILE_ACCESS,127.0.1.1,11:41:54,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:41:59.404295,root,FILE_ACCESS,127.0.1.1,11:41:59,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:42:04.483399,root,FILE_ACCESS,127.0.1.1,11:42:04,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:42:09.539409,root,FILE_ACCESS,127.0.1.1,11:42:09,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:42:14.590961,root,FILE_ACCESS,127.0.1.1,11:42:14,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:42:19.742175,root,FILE_ACCESS,127.0.1.1,11:42:19,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:42:24.791680,root,FILE_ACCESS,127.0.1.1,11:42:24,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:42:29.837497,root,FILE_ACCESS,127.0.1.1,11:42:29,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:42:34.894711,root,FILE_ACCESS,127.0.1.1,11:42:34,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:42:39.929880,root,FILE_ACCESS,127.0.1.1,11:42:39,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:42:44.966795,root,FILE_ACCESS,127.0.1.1,11:42:44,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:42:50.018151,root,FILE_ACCESS,127.0.1.1,11:42:50,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:42:55.112543,root,FILE_ACCESS,127.0.1.1,11:42:55,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:43:00.404952,root,FILE_ACCESS,127.0.1.1,11:43:00,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:43:05.480742,root,FILE_ACCESS,127.0.1.1,11:43:05,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:43:10.658568,root,FILE_ACCESS,127.0.1.1,11:43:10,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:43:15.695039,root,FILE_ACCESS,127.0.1.1,11:43:15,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:43:20.744800,root,FILE_ACCESS,127.0.1.1,11:43:20,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:43:25.778637,root,FILE_ACCESS,127.0.1.1,11:43:25,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:43:30.828558,root,FILE_ACCESS,127.0.1.1,11:43:30,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:43:35.970116,root,FILE_ACCESS,127.0.1.1,11:43:35,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:43:41.006266,root,FILE_ACCESS,127.0.1.1,11:43:41,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:43:46.039165,root,FILE_ACCESS,127.0.1.1,11:43:46,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:43:51.076347,root,FILE_ACCESS,127.0.1.1,11:43:51,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:43:56.146574,root,FILE_ACCESS,127.0.1.1,11:43:56,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:44:01.213876,root,FILE_ACCESS,127.0.1.1,11:44:01,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:44:06.308231,root,FILE_ACCESS,127.0.1.1,11:44:06,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:44:11.348114,root,FILE_ACCESS,127.0.1.1,11:44:11,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:44:16.400357,root,FILE_ACCESS,127.0.1.1,11:44:16,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:44:21.442014,root,FILE_ACCESS,127.0.1.1,11:44:21,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:44:26.588420,root,FILE_ACCESS,127.0.1.1,11:44:26,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:44:31.626239,root,FILE_ACCESS,127.0.1.1,11:44:31,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:44:36.666901,root,FILE_ACCESS,127.0.1.1,11:44:36,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:44:41.707214,root,FILE_ACCESS,127.0.1.1,11:44:41,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:44:46.789900,root,FILE_ACCESS,127.0.1.1,11:44:46,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:44:51.835786,root,FILE_ACCESS,127.0.1.1,11:44:51,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:44:56.916570,root,FILE_ACCESS,127.0.1.1,11:44:56,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:45:01.951548,root,FILE_ACCESS,127.0.1.1,11:45:01,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:45:07.017673,root,FILE_ACCESS,127.0.1.1,11:45:07,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:45:12.055651,root,FILE_ACCESS,127.0.1.1,11:45:12,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:45:17.171570,root,FILE_ACCESS,127.0.1.1,11:45:17,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:45:22.319311,root,FILE_ACCESS,127.0.1.1,11:45:22,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:45:27.674292,root,FILE_ACCESS,127.0.1.1,11:45:27,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:45:32.704311,root,FILE_ACCESS,127.0.1.1,11:45:32,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:45:37.730846,root,FILE_ACCESS,127.0.1.1,11:45:37,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:45:42.771557,root,FILE_ACCESS,127.0.1.1,11:45:42,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:45:47.819406,root,FILE_ACCESS,127.0.1.1,11:45:47,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:45:52.879162,root,FILE_ACCESS,127.0.1.1,11:45:52,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:45:57.916175,root,FILE_ACCESS,127.0.1.1,11:45:57,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:46:02.950627,root,FILE_ACCESS,127.0.1.1,11:46:02,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:46:07.979649,root,FILE_ACCESS,127.0.1.1,11:46:07,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:46:13.010925,root,FILE_ACCESS,127.0.1.1,11:46:13,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:46:18.048746,root,FILE_ACCESS,127.0.1.1,11:46:18,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:46:23.079544,root,FILE_ACCESS,127.0.1.1,11:46:23,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:46:28.114584,root,FILE_ACCESS,127.0.1.1,11:46:28,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:46:33.148246,root,FILE_ACCESS,127.0.1.1,11:46:33,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:46:38.180770,root,FILE_ACCESS,127.0.1.1,11:46:38,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:46:43.214754,root,FILE_ACCESS,127.0.1.1,11:46:43,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:46:48.256986,root,FILE_ACCESS,127.0.1.1,11:46:48,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:46:53.288668,root,FILE_ACCESS,127.0.1.1,11:46:53,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:46:58.320455,root,FILE_ACCESS,127.0.1.1,11:46:58,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:47:03.351946,root,FILE_ACCESS,127.0.1.1,11:47:03,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:47:08.396236,root,FILE_ACCESS,127.0.1.1,11:47:08,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:47:13.434256,root,FILE_ACCESS,127.0.1.1,11:47:13,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:47:18.468002,root,FILE_ACCESS,127.0.1.1,11:47:18,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:47:25.572546,root,FILE_ACCESS,127.0.1.1,11:47:25,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:47:30.615810,root,FILE_ACCESS,127.0.1.1,11:47:30,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:47:35.647288,root,FILE_ACCESS,127.0.1.1,11:47:35,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:47:40.677618,root,FILE_ACCESS,127.0.1.1,11:47:40,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:47:45.710986,root,FILE_ACCESS,127.0.1.1,11:47:45,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:47:50.746861,root,FILE_ACCESS,127.0.1.1,11:47:50,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:47:55.784729,root,FILE_ACCESS,127.0.1.1,11:47:55,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:50:21.601886,root,FILE_ACCESS,127.0.1.1,11:50:21,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:50:51.623913,root,FILE_ACCESS,127.0.1.1,11:50:51,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:50:56.663205,root,FILE_ACCESS,127.0.1.1,11:50:56,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:51:01.753636,root,FILE_ACCESS,127.0.1.1,11:51:01,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:51:06.843309,root,FILE_ACCESS,127.0.1.1,11:51:06,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:51:11.881915,root,FILE_ACCESS,127.0.1.1,11:51:11,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:51:16.993960,root,FILE_ACCESS,127.0.1.1,11:51:16,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:51:22.035405,root,FILE_ACCESS,127.0.1.1,11:51:22,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:51:27.076379,root,FILE_ACCESS,127.0.1.1,11:51:27,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:51:32.187356,root,FILE_ACCESS,127.0.1.1,11:51:32,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:51:37.228444,root,FILE_ACCESS,127.0.1.1,11:51:37,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:51:42.274454,root,FILE_ACCESS,127.0.1.1,11:51:42,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:51:47.312961,root,FILE_ACCESS,127.0.1.1,11:51:47,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:51:52.346035,root,FILE_ACCESS,127.0.1.1,11:51:52,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:51:57.448149,root,FILE_ACCESS,127.0.1.1,11:51:57,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
-2026-02-20T11:52:02.537039,root,FILE_ACCESS,127.0.1.1,11:52:02,India,Kali Linux VM,5,0,5,"[""0zapftis.rar"", ""cridex_memdump.zip"", ""Desktop"", ""Documents"", ""Downloads""]"
+Time,User,IP,Device,Action,Files,Risk,Decision,Status
+2026-02-21T19:28:57.149500,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:29:02.283425,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:29:07.331107,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:29:12.385356,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:29:17.446385,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:29:22.534405,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:29:27.709266,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:29:32.767595,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:29:37.827000,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:29:42.884604,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:29:48.127502,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:29:53.195457,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:29:58.248208,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:30:03.320415,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:30:08.418051,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:30:13.471596,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:30:18.615981,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:30:23.677924,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:30:28.740407,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:30:33.807001,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:30:38.861124,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:30:43.960130,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:30:49.142719,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:30:54.225918,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:30:59.301208,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:31:04.460593,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:31:09.545059,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:31:14.657459,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:31:19.777276,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:31:24.846832,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:31:29.948743,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:31:35.049710,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:31:40.120921,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:31:45.211323,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:31:50.272520,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:31:55.394937,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:32:00.594321,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:32:05.668676,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:32:10.990010,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:32:16.071829,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:32:21.142066,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:32:26.208941,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:32:31.305678,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:32:36.405383,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:32:41.560257,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:32:46.635054,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:32:51.757801,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:32:56.857391,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:33:01.935448,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:33:07.000338,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:33:12.055587,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:33:17.164453,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:33:22.269107,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:33:27.326586,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:33:32.385595,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:33:37.479300,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:33:42.635660,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:33:47.726509,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:33:52.856748,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:33:57.943015,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:34:03.052725,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:34:08.157547,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:34:13.206903,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:34:18.285770,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:34:23.359873,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:34:28.432666,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:34:33.500744,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:34:38.572307,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:34:43.962543,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:34:49.034055,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:34:54.101641,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:34:59.181890,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:35:04.272686,kali,,Kali Linux mu ,FILE_ACCESS,,0,ALLOW,Normal
+2026-02-21T19:35:09.339124,kali,,Kali Linux mu ,FILE_ACCESS,No Files,0,ALLOW,Normal
+2026-02-21T19:35:14.399028,kali,,Kali Linux mu ,FILE_ACCESS,No Files,0,ALLOW,Normal
+2026-02-21T19:35:19.702124,kali,,Kali Linux mu ,FILE_ACCESS,No Files,0,ALLOW,Normal
+2026-02-21T19:35:24.802357,kali,,Kali Linux mu ,FILE_ACCESS,No Files,0,ALLOW,Normal
+2026-02-21T19:35:29.884324,kali,,Kali Linux mu ,FILE_ACCESS,No Files,0,ALLOW,Normal
+2026-02-21T19:35:34.960563,kali,,Kali Linux mu ,FILE_ACCESS,No Files,0,ALLOW,Normal
+2026-02-21T19:35:40.026550,kali,,Kali Linux mu ,FILE_ACCESS,No Files,0,ALLOW,Normal
+2026-02-21T19:35:45.142486,kali,,Kali Linux mu ,FILE_ACCESS,No Files,0,ALLOW,Normal
+2026-02-21T19:35:50.259754,kali,,Kali Linux mu ,FILE_ACCESS,No Files,0,ALLOW,Normal
+2026-02-21T19:35:55.322415,kali,,Kali Linux mu ,FILE_ACCESS,No Files,0,ALLOW,Normal
+2026-02-21T19:36:00.481510,kali,,Kali Linux mu ,FILE_ACCESS,No Files,0,ALLOW,Normal
+2026-02-21T19:36:05.577148,kali,,Kali Linux mu ,FILE_ACCESS,No Files,0,ALLOW,Normal
+2026-02-21T19:36:10.646099,kali,,Kali Linux mu ,FILE_ACCESS,No Files,0,ALLOW,Normal
+2026-02-21T19:36:15.702572,kali,,Kali Linux mu ,FILE_ACCESS,No Files,0,ALLOW,Normal
+2026-02-21T19:36:21.021555,kali,,Kali Linux mu ,FILE_ACCESS,No Files,0,ALLOW,Normal
+2026-02-21T19:36:26.087424,kali,,Kali Linux mu ,FILE_ACCESS,No Files,0,ALLOW,Normal
+2026-02-21T19:36:31.154834,kali,,Kali Linux mu ,FILE_ACCESS,No Files,0,ALLOW,Normal
+2026-02-21T19:41:49.517092,intern,127.0.1.1,Kali-Linux,CREATE,/home/kali/.mozilla/firefox/97n16y6v.default-esr/datareporting/glean/db/data.safe.tmp,0,ALLOW,Normal
+2026-02-21T19:41:49.617418,intern,127.0.1.1,Kali-Linux,MODIFY,/home/kali/.mozilla/firefox/97n16y6v.default-esr/datareporting/glean/db/data.safe.tmp,25,ALLOW,Normal
+2026-02-21T19:42:01.944373,intern,127.0.1.1,Kali-Linux,CREATE,/home/kali/.mozilla/firefox/97n16y6v.default-esr/datareporting/glean/db/data.safe.tmp,0,ALLOW,Normal
+2026-02-21T19:42:02.002490,intern,127.0.1.1,Kali-Linux,MODIFY,/home/kali/.mozilla/firefox/97n16y6v.default-esr/datareporting/glean/db/data.safe.tmp,25,ALLOW,Normal
+2026-02-21T19:42:04.553248,intern,127.0.1.1,Kali-Linux,MODIFY,/home/kali/.mozilla/firefox/97n16y6v.default-esr/cookies.sqlite-wal,25,ALLOW,Normal
+2026-02-21T19:42:04.607466,intern,127.0.1.1,Kali-Linux,MODIFY,/home/kali/.mozilla/firefox/97n16y6v.default-esr/cookies.sqlite-wal,25,ALLOW,Normal
+2026-02-21T19:42:04.656705,intern,127.0.1.1,Kali-Linux,MODIFY,/home/kali/.mozilla/firefox/97n16y6v.default-esr/cookies.sqlite-wal,25,ALLOW,Normal
+2026-02-21T19:42:11.912355,intern,127.0.1.1,Kali-Linux,CREATE,/home/kali/.mozilla/firefox/97n16y6v.default-esr/datareporting/aborted-session-ping.tmp,0,ALLOW,Normal
+2026-02-21T19:42:11.960708,intern,127.0.1.1,Kali-Linux,MODIFY,/home/kali/.mozilla/firefox/97n16y6v.default-esr/datareporting/aborted-session-ping.tmp,25,ALLOW,Normal
+2026-02-21T19:42:12.463087,intern,127.0.1.1,Kali-Linux,CREATE,/home/kali/.cache/mozilla/firefox/97n16y6v.default-esr/cache2/entries/27693644E4A637B2B3B17255E0F4D16EC3EA4E10,0,ALLOW,Normal
+2026-02-21T19:42:12.537095,intern,127.0.1.1,Kali-Linux,MODIFY,/home/kali/.cache/mozilla/firefox/97n16y6v.default-esr/cache2/entries/27693644E4A637B2B3B17255E0F4D16EC3EA4E10,25,ALLOW,Normal
+2026-02-21T19:42:12.592498,intern,127.0.1.1,Kali-Linux,MODIFY,/home/kali/.cache/mozilla/firefox/97n16y6v.default-esr/cache2/entries/27693644E4A637B2B3B17255E0F4D16EC3EA4E10,25,ALLOW,Normal
+2026-02-21T19:42:12.641256,intern,127.0.1.1,Kali-Linux,CREATE,/home/kali/.cache/mozilla/firefox/97n16y6v.default-esr/activity-stream.contile.json.tmp,0,ALLOW,Normal
+2026-02-21T19:42:12.702161,intern,127.0.1.1,Kali-Linux,MODIFY,/home/kali/.cache/mozilla/firefox/97n16y6v.default-esr/activity-stream.contile.json.tmp,25,ALLOW,Normal
+2026-02-21T19:42:13.111683,intern,127.0.1.1,Kali-Linux,CREATE,/home/kali/.mozilla/firefox/97n16y6v.default-esr/prefs-1.js,0,ALLOW,Normal
+2026-02-21T19:42:13.162420,intern,127.0.1.1,Kali-Linux,MODIFY,/home/kali/.mozilla/firefox/97n16y6v.default-esr/prefs-1.js,25,ALLOW,Normal
+2026-02-21T19:42:16.257157,intern,127.0.1.1,Kali-Linux,DELETE,/home/kali/.cache/mozilla/firefox/97n16y6v.default-esr/cache2/doomed/238192601,25,ALLOW,Normal
+2026-02-21T19:42:17.723678,intern,127.0.1.1,Kali-Linux,CREATE,/home/kali/.cache/mozilla/firefox/97n16y6v.default-esr/cache2/entries/D0F48A0632B6C451791F4257697E861961F06A6F,0,ALLOW,Normal
+2026-02-21T19:42:17.774124,intern,127.0.1.1,Kali-Linux,MODIFY,/home/kali/.cache/mozilla/firefox/97n16y6v.default-esr/cache2/entries/D0F48A0632B6C451791F4257697E861961F06A6F,25,ALLOW,Normal
+2026-02-21T19:43:04.572875,intern,127.0.1.1,Kali-Linux,MODIFY,/home/kali/.mozilla/firefox/97n16y6v.default-esr/cookies.sqlite-wal,25,ALLOW,Normal
+2026-02-21T19:43:04.633996,intern,127.0.1.1,Kali-Linux,MODIFY,/home/kali/.mozilla/firefox/97n16y6v.default-esr/cookies.sqlite-wal,25,ALLOW,Normal
+2026-02-21T19:43:04.691462,intern,127.0.1.1,Kali-Linux,MODIFY,/home/kali/.mozilla/firefox/97n16y6v.default-esr/cookies.sqlite,25,ALLOW,Normal
+2026-02-21T19:43:04.744473,intern,127.0.1.1,Kali-Linux,MODIFY,/home/kali/.mozilla/firefox/97n16y6v.default-esr/cookies.sqlite-wal,25,ALLOW,Normal
+2026-02-21T19:43:04.806692,intern,127.0.1.1,Kali-Linux,MODIFY,/home/kali/.mozilla/firefox/97n16y6v.default-esr/cookies.sqlite-wal,25,ALLOW,Normal
+2026-02-21T19:43:16.430908,intern,127.0.1.1,Kali-Linux,DELETE,/home/kali/.cache/mozilla/firefox/97n16y6v.default-esr/cache2/doomed/41790854,25,ALLOW,Normal
+2026-02-21T19:54:45.474462,intern,127.0.1.1,Kali-Linux,CREATE,/home/kali/.mozilla/firefox/97n16y6v.default-esr/datareporting/glean/db/data.safe.tmp,0,ALLOW,Normal
+2026-02-21T19:54:45.544878,intern,127.0.1.1,Kali-Linux,MODIFY,/home/kali/.mozilla/firefox/97n16y6v.default-esr/datareporting/glean/db/data.safe.tmp,25,ALLOW,Normal
+2026-02-21T19:55:05.102038,intern,127.0.1.1,Kali-Linux,MODIFY,/home/kali/.mozilla/firefox/97n16y6v.default-esr/cookies.sqlite-wal,25,ALLOW,Normal
+2026-02-21T19:55:05.150657,intern,127.0.1.1,Kali-Linux,MODIFY,/home/kali/.mozilla/firefox/97n16y6v.default-esr/cookies.sqlite,25,ALLOW,Normal
+2026-02-21T19:55:05.194105,intern,127.0.1.1,Kali-Linux,MODIFY,/home/kali/.mozilla/firefox/97n16y6v.default-esr/cookies.sqlite-wal,25,ALLOW,Normal
+2026-02-21T19:57:35.758962,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,CREATE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,0,ALLOW,Normal
+2026-02-21T19:57:36.601218,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,25,ALLOW,Normal
+2026-02-21T19:57:37.334497,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,CREATE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/usage-journal,0,ALLOW,Normal
+2026-02-21T19:57:38.576149,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/usage,25,ALLOW,Normal
+2026-02-21T19:57:39.179269,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,25,ALLOW,Normal
+2026-02-21T19:57:40.189615,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite,25,ALLOW,Normal
+2026-02-21T19:57:40.703946,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,DELETE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,25,ALLOW,Normal
+2026-02-21T19:57:41.119329,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,DELETE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/usage-journal,25,ALLOW,Normal
+2026-02-21T19:57:42.026012,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,CREATE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/datareporting/glean/db/data.safe.tmp,0,ALLOW,Normal
+2026-02-21T19:57:42.654047,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/datareporting/glean/db/data.safe.tmp,25,ALLOW,Normal
+2026-02-21T19:57:52.653014,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,CREATE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,0,ALLOW,Normal
+2026-02-21T19:57:53.080892,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,25,ALLOW,Normal
+2026-02-21T19:57:54.213776,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,CREATE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/usage-journal,0,ALLOW,Normal
+2026-02-21T19:57:54.632542,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/usage,25,ALLOW,Normal
+2026-02-21T19:57:54.924386,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,25,ALLOW,Normal
+2026-02-21T19:57:55.293787,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite,25,ALLOW,Normal
+2026-02-21T19:57:56.589455,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,DELETE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,25,ALLOW,Normal
+2026-02-21T19:57:57.402647,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,DELETE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/usage-journal,25,ALLOW,Normal
+2026-02-21T19:57:58.619623,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,CREATE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,0,ALLOW,Normal
+2026-02-21T19:57:59.373688,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,25,ALLOW,Normal
+2026-02-21T19:58:00.534363,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,CREATE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/usage-journal,0,ALLOW,Normal
+2026-02-21T19:58:00.877691,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/usage,25,ALLOW,Normal
+2026-02-21T19:58:01.805841,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,25,ALLOW,Normal
+2026-02-21T19:58:02.689024,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,25,ALLOW,Normal
+2026-02-21T19:58:02.922724,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite,25,ALLOW,Normal
+2026-02-21T19:58:03.641563,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,DELETE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,25,ALLOW,Normal
+2026-02-21T19:58:04.596672,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,DELETE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/usage-journal,25,ALLOW,Normal
+2026-02-21T19:58:04.859608,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,CREATE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,0,ALLOW,Normal
+2026-02-21T19:58:05.486642,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,25,ALLOW,Normal
+2026-02-21T19:58:06.499428,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,CREATE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/usage-journal,0,ALLOW,Normal
+2026-02-21T19:58:06.907912,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/usage,25,ALLOW,Normal
+2026-02-21T19:58:07.940307,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,25,ALLOW,Normal
+2026-02-21T19:58:08.603531,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite,25,ALLOW,Normal
+2026-02-21T19:58:08.898252,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,DELETE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,25,ALLOW,Normal
+2026-02-21T19:58:09.518557,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,DELETE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/usage-journal,25,ALLOW,Normal
+2026-02-21T19:58:10.399699,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,CREATE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,0,ALLOW,Normal
+2026-02-21T19:58:10.778421,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,25,ALLOW,Normal
+2026-02-21T19:58:11.775286,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,CREATE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/usage-journal,0,ALLOW,Normal
+2026-02-21T19:58:12.538706,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/usage,25,ALLOW,Normal
+2026-02-21T19:58:12.669293,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,25,ALLOW,Normal
+2026-02-21T19:58:12.809212,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite,25,ALLOW,Normal
+2026-02-21T19:58:12.929855,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,DELETE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,25,ALLOW,Normal
+2026-02-21T19:58:13.094238,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,DELETE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/usage-journal,25,ALLOW,Normal
+2026-02-21T19:58:14.966397,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,CREATE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,0,ALLOW,Normal
+2026-02-21T19:58:16.564156,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,25,ALLOW,Normal
+2026-02-21T19:58:16.902682,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,CREATE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/usage-journal,0,ALLOW,Normal
+2026-02-21T19:58:17.657701,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/usage,25,ALLOW,Normal
+2026-02-21T19:58:18.641044,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,25,ALLOW,Normal
+2026-02-21T19:58:19.512406,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite,25,ALLOW,Normal
+2026-02-21T19:58:20.623403,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,DELETE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,25,ALLOW,Normal
+2026-02-21T19:58:21.470405,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,DELETE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/usage-journal,25,ALLOW,Normal
+2026-02-21T19:58:22.588348,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,CREATE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,0,ALLOW,Normal
+2026-02-21T19:58:22.938050,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,25,ALLOW,Normal
+2026-02-21T19:58:23.818355,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,CREATE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/usage-journal,0,ALLOW,Normal
+2026-02-21T19:58:24.653434,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/usage,25,ALLOW,Normal
+2026-02-21T19:58:25.340892,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,25,ALLOW,Normal
+2026-02-21T19:58:25.956489,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite,25,ALLOW,Normal
+2026-02-21T19:58:26.628918,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,DELETE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,25,ALLOW,Normal
+2026-02-21T19:58:27.094911,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,DELETE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/usage-journal,25,ALLOW,Normal
+2026-02-21T19:58:27.697719,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,CREATE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,0,ALLOW,Normal
+2026-02-21T19:58:28.363091,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,25,ALLOW,Normal
+2026-02-21T19:58:28.656088,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,CREATE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/usage-journal,0,ALLOW,Normal
+2026-02-21T19:58:28.807613,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/usage,25,ALLOW,Normal
+2026-02-21T19:58:28.890571,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,25,ALLOW,Normal
+2026-02-21T19:58:29.037420,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite,25,ALLOW,Normal
+2026-02-21T19:58:29.130876,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,DELETE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,25,ALLOW,Normal
+2026-02-21T19:58:29.229117,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,DELETE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/usage-journal,25,ALLOW,Normal
+2026-02-21T19:58:30.020736,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,CREATE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,0,ALLOW,Normal
+2026-02-21T19:58:30.118239,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,25,ALLOW,Normal
+2026-02-21T19:58:30.265941,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,CREATE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/usage-journal,0,ALLOW,Normal
+2026-02-21T19:58:30.361877,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/usage,25,ALLOW,Normal
+2026-02-21T19:58:30.464417,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,25,ALLOW,Normal
+2026-02-21T19:58:30.555707,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,MODIFY,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite,25,ALLOW,Normal
+2026-02-21T19:58:30.692280,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,DELETE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/data.sqlite-journal,25,ALLOW,Normal
+2026-02-21T19:58:30.780304,intern-SIVA  ,10.0.2.15,Kali-Linux-NEW   ,DELETE,/home/kali/.mozilla/firefox/o5ohsuw0.default-esr/storage/default/https+++web.telegram.org/ls/usage-journal,25,ALLOW,Normal

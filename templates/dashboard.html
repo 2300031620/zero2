@@ -1,88 +1,79 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>LIVE User Activity Feed</title>
+    <title>Zero Trust Dashboard</title>
+    <meta http-equiv="refresh" content="5">
     <style>
-        body {
-            background: #0f172a;
-            color: #e5e7eb;
-            font-family: Arial, sans-serif;
-        }
-        h2 { text-align: center; }
-
-        .log-card {
-            background: #1e293b;
-            padding: 10px 15px;
-            margin: 8px 0;
-            border-radius: 8px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-        .log-card .info { flex: 1; }
-        .log-card .risk {
-            width: 100px;
-            text-align: right;
-        }
-        .progress {
-            height: 10px;
-            border-radius: 5px;
-            background: #334155;
-            overflow: hidden;
-            margin-top: 5px;
-        }
-        .progress-inner {
-            height: 100%;
-            background: #f87171;
-            width: 0%;
-        }
-        .file-list {
-            font-size: 0.85em;
-            color: #cbd5e1;
-        }
+        body { font-family: Arial; background: #f4f4f4; padding: 20px; }
+        table { border-collapse: collapse; width: 100%; background: white; }
+        th, td { padding: 10px; border: 1px solid #ccc; text-align: left; }
+        th { background: #222; color: white; }
+        .high { background-color: #ffcccc; }
+        .medium { background-color: #fff3cd; }
+        .low { background-color: #d4edda; }
     </style>
 </head>
 <body>
 
-<h2>🔴 LIVE User Activity Feed</h2>
+<h2>Zero Trust Insider Threat Monitoring</h2>
 
-<div id="logsContainer"></div>
+<table>
+    <thead>
+        <tr>
+            <th>Time</th>
+            <th>User</th>
+            <th>IP</th>
+            <th>Device</th>
+            <th>Action</th>
+            <th>Files</th>
+            <th>Risk</th>
+            <th>Decision</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody id="logTable"></tbody>
+</table>
 
 <script>
 async function loadLogs() {
-    const res = await fetch("/logs");
-    const data = await res.json();
+    const response = await fetch('/logs');
+    const logs = await response.json();
 
-    const container = document.getElementById("logsContainer");
-    container.innerHTML = "";
+    const table = document.getElementById('logTable');
+    table.innerHTML = "";
 
-    data.reverse().forEach(row => {
-        // Parse file names JSON
-        let files = row.file_names;
-        try { files = JSON.parse(row.file_names); } catch(e){}
+    logs.reverse().forEach(log => {
 
-        // Risk score (if available, else default 0)
-        let risk = row.risk_score ? row.risk_score : 0;
+        let riskClass = "low";
+        if (log.Risk >= 70) riskClass = "high";
+        else if (log.Risk >= 40) riskClass = "medium";
 
-        container.innerHTML += `
-        <div class="log-card">
-            <div class="info">
-                <strong>${row.user}</strong> | ${row.action} | ${row.source_ip} | ${row.device} <br>
-                Timestamp: ${row.timestamp} | File Count: ${row.file_access_count} | Failed: ${row.failed_logins} <br>
-                Files: <span class="file-list">${files.join(", ")}</span>
-            </div>
-            <div class="risk">
-                Risk: ${risk}%
-                <div class="progress"><div class="progress-inner" style="width:${risk}%"></div></div>
-            </div>
-        </div>`;
+        let fileDisplay = "0 files";
+
+        if (log.Files && log.Files !== "No Files") {
+            let count = log.Files.split(",").length;
+            fileDisplay = count + " file(s)<br><small>" + log.Files + "</small>";
+        }
+
+        table.innerHTML += `
+            <tr class="${riskClass}">
+                <td>${log.Time}</td>
+                <td>${log.User}</td>
+                <td>${log.IP}</td>
+                <td>${log.Device}</td>
+                <td>${log.Action}</td>
+                <td>${fileDisplay}</td>
+                <td>${log.Risk}</td>
+                <td>${log.Decision}</td>
+                <td>${log.Status}</td>
+            </tr>
+        `;
     });
 }
 
-setInterval(loadLogs, 3000);
 loadLogs();
+setInterval(loadLogs, 5000);
 </script>
 
 </body>
 </html>
-1

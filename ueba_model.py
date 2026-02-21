@@ -1,15 +1,36 @@
-import pandas as pd
-from sklearn.ensemble import IsolationForest
+import json
+import os
 
-# Load logs
-data = pd.read_csv("logs.csv")
+FEATURE_FILE = "ueba_features.json"
 
-features = data[['file_access_count', 'failed_logins']]
-model = IsolationForest(contamination=0.3, random_state=42)
-model.fit(features)
+OP_RISK = {
+    "READ": 1,
+    "CREATE": 2,
+    "MODIFY": 4,
+    "DELETE": 5
+}
 
-# Predict anomaly
-data['anomaly'] = model.predict(features)
-data['risk_score'] = model.decision_function(features) * -100
+def load_features():
+    with open(FEATURE_FILE) as f:
+        return json.load(f)
 
-print(data[['user', 'risk_score', 'anomaly']])
+def get_priority(path, fmap):
+    for p, v in fmap.items():
+        if path.startswith(p):
+            return v
+    return 1
+
+def calculate_risk(event):
+    features = load_features()
+    fmap = features["file_priority"]
+    risk = 0
+
+    for f in event["files"]:
+        pr = get_priority(f["path"], fmap)
+        op = OP_RISK.get(f["operation"], 1)
+        risk += pr * op
+
+    if event.get("failed_logins", 0) > 3:
+        risk += 20
+
+    return min(risk, 100)

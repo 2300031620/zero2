@@ -1,60 +1,46 @@
+import pandas as pd
 import json
-from datetime import datetime
-from collections import defaultdict
+import os
 
-LOG_FILE = "windows_logs.json"
-OUTPUT_FILE = "ueba_features.json"
+LOG_FILE = "logs.csv"
+FEATURE_FILE = "ueba_features.json"
 
-FAILED_LOGIN_EVENTS = {4625}
-PRIVILEGE_EVENTS = {4672}
+def extract_features():
+    if not os.path.exists(LOG_FILE):
+        return {}
 
-users = defaultdict(list)
+    df = pd.read_csv(LOG_FILE)
 
-with open(LOG_FILE, "r") as f:
-    logs = json.load(f)
+    user_profiles = {}
 
-for log in logs:
-    user = log.get("user", "SYSTEM")
+    for _, row in df.iterrows():
+        user = row["user"]
 
-    time_str = log.get("time")
-    if not time_str:
-        continue
+        if user not in user_profiles:
+            user_profiles[user] = {
+                "known_ips": set(),
+                "known_devices": set(),
+                "avg_file_access": [],
+                "avg_failed_logins": []
+            }
 
-    try:
-        time = datetime.strptime(time_str, "%a %b %d %H:%M:%S %Y")
-    except ValueError:
-        continue
+        user_profiles[user]["known_ips"].add(row["source_ip"])
+        user_profiles[user]["known_devices"].add(row["device"])
+        user_profiles[user]["avg_file_access"].append(row["file_access_count"])
+        user_profiles[user]["avg_failed_logins"].append(row["failed_logins"])
 
-    users[user].append({
-        "event_id": log.get("event_id"),
-        "time": time,
-        "event_type": log.get("event_type")
-    })
+    # Normalize
+    for user in user_profiles:
+        user_profiles[user]["known_ips"] = list(user_profiles[user]["known_ips"])
+        user_profiles[user]["known_devices"] = list(user_profiles[user]["known_devices"])
+        user_profiles[user]["avg_file_access"] = sum(user_profiles[user]["avg_file_access"]) / max(1, len(user_profiles[user]["avg_file_access"]))
+        user_profiles[user]["avg_failed_logins"] = sum(user_profiles[user]["avg_failed_logins"]) / max(1, len(user_profiles[user]["avg_failed_logins"]))
 
-ueba_output = []
+    with open(FEATURE_FILE, "w") as f:
+        json.dump(user_profiles, f, indent=4)
 
-for user, events in users.items():
-    failed_logins = sum(1 for e in events if e["event_id"] in FAILED_LOGIN_EVENTS)
-    privilege_escalation = any(e["event_id"] in PRIVILEGE_EVENTS for e in events)
-    off_hours = any(e["time"].hour < 6 or e["time"].hour > 22 for e in events)
+    return user_profiles
 
-    risk = failed_logins * 10
-    if privilege_escalation:
-        risk += 40
-    if off_hours:
-        risk += 15
 
-    risk = min(risk, 100)
-
-    ueba_output.append({
-        "user": user,
-        "failed_logins": failed_logins,
-        "privilege_escalation": privilege_escalation,
-        "off_hours_activity": off_hours,
-        "risk_score": risk
-    })
-
-with open(OUTPUT_FILE, "w") as f:
-    json.dump(ueba_output, f, indent=4)
-
-print("[+] UEBA features generated successfully")
+if __name__ == "__main__":
+    extract_features()
